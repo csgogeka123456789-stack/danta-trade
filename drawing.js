@@ -54,9 +54,14 @@ toggle.hidden = false;
 // Keep the anchor links usable even if JavaScript never loads.
 const menu = document.querySelector(".menu");
 const header = menu.closest("header");
+const navigation = document.querySelector("#navigation");
+const compact = window.matchMedia("(max-width: 46rem)");
 function setOpen(open) {
+  header.classList.toggle("menu-open", open);
+  navigation.inert = compact.matches && !open;
   menu.setAttribute("aria-expanded", String(open));
 }
+setOpen(false);
 menu.hidden = false;
 menu.addEventListener("click", () => setOpen(menu.getAttribute("aria-expanded") !== "true"));
 header.addEventListener("click", event => {
@@ -74,4 +79,4 @@ header.addEventListener("focusout", event => {
 document.addEventListener("click", event => {
   if (!header.contains(event.target)) setOpen(false);
 });
-window.matchMedia("(max-width: 46rem)").addEventListener("change", () => setOpen(false));
+compact.addEventListener("change", () => setOpen(false));

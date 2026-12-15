@@ -18,6 +18,8 @@
     <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
     <symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
     <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v1"/></symbol>
+    <symbol id="done" viewBox="0 0 24 24"><path d="m3 13 6 6L21 6"/></symbol>
   </svg>
   <a class="skip" href="#main">К содержанию</a>
   <header class="wrap masthead">
@@ -41,7 +43,7 @@
     <section class="intro wrap" aria-labelledby="main-title">
       <div class="intro-copy">
         <h1 id="main-title">Строительный<br> крепёж оптом<br> в Гродно</h1>
-        <p>Болты, гайки и крепёж для монтажа.<br>Цену и наличие уточняйте по&nbsp;телефону или&nbsp;по&nbsp;почте.</p>
+        <p>Болты, гайки и&nbsp;крепёж для&nbsp;монтажа.<br>Узнайте цену и&nbsp;наличие по&nbsp;телефону или&nbsp;по&nbsp;почте.</p>
         <div class="actions">
           <a class="call" href="tel:+375293623770"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>Позвонить</a>
           <a class="write" href="mailto:dantatreid.by@gmail.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Написать на почту</a>
@@ -52,7 +54,7 @@
           <title id="drawing-title">Болтовое соединение в разборе. Болт, шайба и гайка</title>
           <defs>
             <pattern id="grid" width="32" height="32" x="12" y="14" patternUnits="userSpaceOnUse">
-              <path d="M32 0H0V32" fill="none" stroke="#bfd3eb" stroke-width="1.2"/>
+              <path d="M32 0H0V32" fill="none" stroke="#c4d6eb" stroke-width="1"/>
             </pattern>
             <pattern id="hatch" width="4" height="4" patternTransform="rotate(32)" patternUnits="userSpaceOnUse">
               <path d="M2 0V4" stroke="currentColor" stroke-width="1.25"/>
@@ -76,7 +78,7 @@
               <path d="M0-110 53-55V55L0 110-53 55V-55Z" fill="none"/>
             </g>
             <!-- A turn consists of a crest, a shaded flank and an engraved edge. -->
-            <g id="turn" stroke-width="1.6">
+            <g id="turn" stroke-width="1.1">
               <path fill="#eef6ff" d="M-5-51 0-56C-42-55-37 55 6 56L12 51 9-51Z"/>
               <path fill="#b2d0ff" d="M0-56C-42-55-37 55 6 56L12 51C-23 49-29-52 5-51Z"/>
               <path fill="none" d="M-2-54C-41-47-33 53 5 54M-23 23Q-16 46 2 50" stroke-width="1"/>
@@ -99,13 +101,31 @@
             <clipPath id="past-nut"><path d="M638-56a31 56 0 0 0 0 112H800V-56Z"/></clipPath>
           </defs>
           <rect x="12" y="14" width="736" height="512" fill="url(#grid)"/>
-          <g stroke="#6995ca" stroke-width="1.35" fill="none">
+          <g stroke="#5586c2" stroke-width="1.35" fill="none">
             <use href="#cross" x="12" y="14"/><use href="#cross" x="748" y="14"/>
             <use href="#cross" x="12" y="526"/><use href="#cross" x="748" y="526"/>
           </g>
+          <g class="guides" fill="none" stroke="#719ccd" stroke-width="1">
+            <path d="M380 6V22M380 518V534M4 270H20M740 270H756"/>
+            <g stroke-dasharray="14 5 2 5" transform="translate(138 137) rotate(29) scale(.93)">
+              <ellipse cx="30" rx="69" ry="126"/>
+              <path d="M30-141V141"/>
+              <ellipse cx="444" rx="63" ry="112"/>
+              <path d="M444-127V127"/>
+              <ellipse cx="638" rx="66" ry="121"/>
+              <path d="M638-133V133"/>
+            </g>
+          </g>
           <g transform="translate(138 137) rotate(29) scale(.93)">
             <path d="M-150 0H746" stroke="currentColor" stroke-dasharray="18 6 3 6" stroke-width="1.4"/>
+            <g class="outlines" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">
+              <path pathLength="1" d="M30-110H-40L-93-55V55L-40 110H30L83 55V-55ZM30-110L-23-55V55L30 110M-93-55H-23M-93 55H-23"/>
+              <path pathLength="1" d="M30-56a31 56 0 0 0 0 112H314L324 47a26 47 0 0 0 0-94L311-56ZM324-47a26 47 0 0 0 0 94"/>
+              <path pathLength="1" d="M444-97a54 97 0 1 1 0 194 54 97 0 1 1 0-194M444-59a33 59 0 1 1 0 118 33 59 0 1 1 0-118"/>
+              <path pathLength="1" d="M638-110H568L515-55V55L568 110H638L691 55V-55ZM638-110L585-55V55L638 110M515-55H585M515 55H585M638-61a34 61 0 1 1 0 122 34 61 0 1 1 0-122"/>
+            </g>
             <g class="parts" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round">
+              <g class="bolt">
               <use href="#hex" x="30"/>
               <path fill="#dbeaff" d="M30-56a31 56 0 0 0 0 112H156V-56Z"/>
               <path fill="#fff" stroke="none" d="M6-36Q-7-7 7 33H153V-36Z"/>
@@ -113,11 +133,13 @@
               <path fill="none" stroke-width="1.4" d="M10-41H156M6-33H156M5-29H156M0 11H156M1 17H156M3 21H156M9 35H156M14 44H156M19 50H156M35-56a31 56 0 0 0 0 112"/>
               <path fill="none" d="M30-56a31 56 0 0 0 0 112H156M30-56H156"/>
               <use href="#thread"/>
+              </g>
               <g class="washer" data-travel="214">
                 <path fill="#d2e6ff" d="M444-97h-17a54 97 0 0 0 0 194h17Z"/>
                 <path fill="url(#lines)" d="M373 0a54 97 0 0 0 54 97h17V0Z"/>
                 <ellipse cx="444" rx="54" ry="97" fill="#fbfdff"/>
                 <ellipse cx="444" rx="51" ry="92" stroke-width="1.15" fill="none"/>
+                <path d="M407 55A47 87 0 0 0 455 85M481-55A47 87 0 0 0 433-85" stroke-width="1.15" fill="none"/>
                 <ellipse cx="444" rx="33" ry="59" fill="#bad7ff"/>
                 <path fill="url(#lines)" d="M444-59a33 59 0 0 1 0 118l-17-9V-50Z"/>
                 <path fill="var(--paper)" d="M435.5-57a33 59 0 0 0 0 114 33 59 0 0 0 0-114Z"/>
@@ -139,9 +161,11 @@
             </g>
           </g>
           <g class="leaders" aria-hidden="true">
-            <path d="M244 196 326 64h86M549 283l69-119h112M609 467l-76 33H422"/>
-            <circle cx="244" cy="196" r="5"/><circle cx="549" cy="283" r="5"/><circle cx="609" cy="467" r="5"/>
-            <text x="336" y="53">Болт</text><text x="627" y="153">Шайба</text><text x="432" y="489">Гайка</text>
+            <path pathLength="1" d="M221 185 300 64H422"/>
+            <path pathLength="1" d="M549 283 618 164H730"/>
+            <path pathLength="1" d="M609 467 533 500H422"/>
+            <circle cx="221" cy="185" r="5"/><circle cx="549" cy="283" r="5"/><circle cx="609" cy="467" r="5"/>
+            <text x="310" y="53">Болт</text><text x="622" y="153">Шайба</text><text x="432" y="489">Гайка</text>
           </g>
         </svg>
         <button class="toggle" type="button" aria-controls="assembly" hidden>
@@ -155,9 +179,9 @@
     </section>
 
     <section class="about" id="about" aria-labelledby="about-title">
-      <div class="wrap section-layout">
-        <h2 id="about-title">О компании</h2>
+      <div class="wrap about-layout">
         <div class="about-copy">
+          <h2 id="about-title">О компании</h2>
           <p>ООО «ДАНТА-Трейд» поставляет строительный крепёж оптом организациям и&nbsp;частным покупателям.</p>
           <p>Компания зарегистрирована в&nbsp;Гродно в&nbsp;2014&nbsp;году.</p>
         </div>
@@ -165,29 +189,29 @@
     </section>
 
     <section class="contacts" id="contacts" aria-labelledby="contacts-title">
-      <div class="wrap section-layout">
-        <div>
+      <div class="wrap contact-layout">
+        <div class="request">
           <h2 id="contacts-title">Контакты</h2>
-          <p>Чтобы узнать цену и наличие, укажите, какой крепёж нужен и&nbsp;в&nbsp;каком количестве.</p>
+          <p>Чтобы узнать цену и&nbsp;наличие, сообщите, какой крепёж нужен и&nbsp;в&nbsp;каком количестве.</p>
         </div>
         <address>
-          <a href="tel:+375293623770">
-            <svg class="icon" aria-hidden="true"><use href="#phone"/></svg>
-            <span>Мобильный</span><strong>+375 29 362-37-70</strong>
-          </a>
-          <a href="tel:+375152680032">
-            <svg class="icon" aria-hidden="true"><use href="#phone"/></svg>
-            <span>Телефон и факс</span><strong>+375 152 68-00-32</strong>
-          </a>
-          <a href="mailto:dantatreid.by@gmail.com">
-            <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
-            <span>Почта</span><strong>dantatreid.by@gmail.com</strong>
-          </a>
-          <a href="https://yandex.by/maps/?text=%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C%2C%20%D0%93%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A1%D1%83%D0%B2%D0%BE%D1%80%D0%BE%D0%B2%D0%B0%2C%20166">
-            <svg class="icon" aria-hidden="true"><use href="#pin"/></svg>
-            <span>На карте</span><strong>г. Гродно, ул. Суворова, 166 <svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong>
-          </a>
+          <div class="channel main-phone">
+            <a href="tel:+375293623770"><span>Мобильный</span><strong>+375 29 362-37-70</strong></a>
+            <button type="button" class="copy" aria-label="Скопировать мобильный номер" data-copy="+375293623770" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><svg class="icon" aria-hidden="true"><use href="#done"/></svg></button>
+          </div>
+          <div class="channel mail">
+            <a href="mailto:dantatreid.by@gmail.com"><span>Электронная почта</span><strong>dantatreid.by@gmail.com</strong></a>
+            <button type="button" class="copy" aria-label="Скопировать электронную почту" data-copy="dantatreid.by@gmail.com" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><svg class="icon" aria-hidden="true"><use href="#done"/></svg></button>
+          </div>
+          <div class="channel fax">
+            <a href="tel:+375152680032"><span>Телефон и факс</span><strong>+375 152 68-00-32</strong></a>
+            <button type="button" class="copy" aria-label="Скопировать городской номер" data-copy="+375152680032" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><svg class="icon" aria-hidden="true"><use href="#done"/></svg></button>
+          </div>
+          <div class="channel location">
+            <a href="https://yandex.by/maps/?text=%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C%2C%20%D0%93%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A1%D1%83%D0%B2%D0%BE%D1%80%D0%BE%D0%B2%D0%B0%2C%20166"><span>На карте</span><strong>г. Гродно, ул. Суворова, 166</strong><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
         </address>
+        <span class="feedback" role="status"></span>
       </div>
     </section>
   </main>

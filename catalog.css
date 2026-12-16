@@ -91,8 +91,6 @@ button:active,.btn:active{transform:translateY(1px)}
 dialog{border:none;width:min(1000px,96vw);padding:18px}
 dialog::backdrop{background:#101f36ba}
 #close{display:flex;margin-left:auto}
-.choices{margin-block:24px 12px;display:grid;grid-template-columns:1fr 1fr}
-#weight{color:var(--text);font-size:16px}
 table{width:100%;border-collapse:collapse;text-align:left;line-height:1.4}
 td,th{padding:14px 10px 14px 0;vertical-align:top;border-bottom:1px solid var(--rule)}
 th{font-weight:500;color:var(--text)}
@@ -112,7 +110,6 @@ main .split:not(path){grid-template-columns:35% 1fr;gap:20px}
 .crumb{margin:10px 0 18px}
 .tiles{gap:24px 14px}
 .item .bar{font-size:14px}
-.choices{gap:10px}
 .detail .bar{gap:6px 14px}
 }
 @media(max-width:46rem){
@@ -150,7 +147,6 @@ main .split>*+*{margin-top:24px}
 }
 @media(max-width:23rem){
 #groups{grid-template-columns:repeat(2,1fr)}
-.choices{grid-template-columns:1fr}
 .btn,.outline{padding-inline:14px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -173,6 +169,7 @@ img[src$="/19.jpg"] { object-view-box: inset(41% 34%); }
 
 .prose h3 + p{margin-top:8px}
 .split > h2{padding-right:16px;text-wrap:balance}
-.qty[hidden],#weight[hidden]{display:none}
 @media(max-width:46rem){#map iframe{height:320px}}
-#weight:not([hidden]){margin-bottom:18px}
+
+.choices{margin-block:24px 20px}
+.choices label{width:min(100%,22rem)}

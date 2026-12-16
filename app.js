@@ -8,10 +8,7 @@ const byKey=k=>list.find(x=>x.key===k)
 const url=x=>`product.html?id=${x.p.id}&v=${x.v}`
 const catLink=g=>'catalog.html?cat='+groups[g]
 const crumb=(title,extra='')=>`<div class="crumb"><a href="index.html">Главная</a> / ${extra}<span>${title}</span></div>`
-const num=n=>n.toLocaleString('ru-RU',{maximumFractionDigits:5})
 const go='<a class="btn" href="catalog.html">Открыть каталог</a>'
-const valid=q=>Number.isSafeInteger(q)&&q>0&&q<=999999999
-function quantity(q=1){return `<label class="qty">Количество, шт.<input type="number" inputmode="numeric" min="1" max="999999999" step="1" required value="${q}"></label>`}
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return
  if(b.dataset.size){
@@ -111,23 +108,19 @@ function product(){
  <div class="bar tabs"><button aria-pressed="true" id="view">Внешний вид</button><button aria-pressed="false" id="plan">Чертёж</button></div>
  <button id="enlarge" aria-label="Увеличить изображение"></button><p class="note" id="legend"></p>
  </div><div><h1>${p.name}</h1><p class="lead" id="designation"></p><p>${p.feature} ${p.use}</p>
- <div class="bar choices"><label>Типоразмер<select id="variant">${p.variants.map(x=>`<option value="${x.v}">${x.size}</option>`).join('')}</select></label>${quantity()}</div>
- <p id="weight" aria-live="polite"></p><a class="btn" href="contacts.html">Уточнить цену и наличие</a>${notice}
+ <div class="bar choices"><label>Типоразмер<select id="variant">${p.variants.map(x=>`<option value="${x.v}">${x.size}</option>`).join('')}</select></label></div>
+ <a class="btn" href="contacts.html">Уточнить цену и наличие</a>${notice}
  <table><caption>Характеристики</caption><tbody></tbody></table>
 </div></div>
  <section class="band"><h2>Подбор к изделию</h2><div id="related"></div></section>
  <dialog><button id="close">Закрыть ×</button><div></div></dialog>`
- const sel=$('#variant'),input=$('.qty input'),modal=$('dialog')
+ const sel=$('#variant'),modal=$('dialog')
  sel.value=p.variants[Number(params.get('v'))]?.v??0
  let x,plan=false
  function picture(){
  $('#plan').setAttribute('aria-pressed',String(plan));$('#view').setAttribute('aria-pressed',String(!plan))
  $('#enlarge').innerHTML=plan?diagram(x):`<img src="${p.image}" alt="${p.name}">`
  $('#legend').textContent=plan?((x.hole?`d₁ — отверстие ${decimal(x.hole)} мм, D — наружный диаметр ${decimal(x.outer)} мм`:`d — номинал ${decimal(x.d)} мм`+(x.length?', L — длина '+x.length+' мм':''))+'. Схема без масштаба.'):(p.i===18?'На фото — анкер серии FAZ II. ':p.i===12?'На фото — короткий образец с полной резьбой (DIN 976). Длина шпильки в каталоге — 1 м. ':'')+'Нажмите на изображение, чтобы увеличить. Размер и покрытие на фото могут отличаться.'
- }
- function mass(){
- const q=input.valueAsNumber
- $('#weight').innerHTML=!valid(q)?'Введите целое число от 1 до 999 999 999.':x.mass?`<strong>≈ ${num(x.mass*q/1000)} кг</strong> за ${num(q)} шт. · ${decimal(x.mass)} кг на 1 000 шт.`:'Массу партии можно уточнить у компании.'
  }
  function update(){
  x=byKey(p.id+':'+sel.value)
@@ -138,9 +131,9 @@ function product(){
  const partner=({0:[3,6,7],1:[0,6,7],2:[0,3],3:[3,6],4:[3,6]})[p.group]||[]
  const related=partner.map(i=>list.find(y=>y.p.i===i&&y.d===x.d&&(!x.pitch||!y.pitch||x.pitch===y.pitch))).filter(Boolean)
  $('#related').innerHTML='<p class="note">'+(related.length?'Подбор по номиналу и, для резьбовых пар, шагу резьбы. Уточните длину и требования к соединению перед заказом.':'Для проверки совместимости сообщите условия монтажа и материал основания.')+'</p>'+(related.length?'<div class="tiles">'+related.map(y=>card(y)).join('')+'</div>':'<a class="link" href="contacts.html">Уточнить совместимость</a>')
- input.closest('label').hidden=!x.mass; $('#weight').hidden=!x.mass; picture();mass()
+ picture()
  }
- input.oninput=mass;sel.onchange=update
+ sel.onchange=update
  $('#plan').onclick=()=>{plan=true;picture()};$('#view').onclick=()=>{plan=false;picture()}
  $('#enlarge').onclick=()=>{$('dialog div').innerHTML=$('#enlarge').innerHTML.replaceAll('threads','bigthreads')+'<p>'+$('#legend').textContent.replace('Нажмите на изображение, чтобы увеличить.','')+'</p>';modal.showModal()}
  $('#close').onclick=()=>modal.close()

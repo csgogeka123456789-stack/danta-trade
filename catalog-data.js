@@ -56,7 +56,7 @@ const products=range.map(([standard,name,feature,use,dimensions,material='Ста
    d, length: D?null:l, hole:D?l:null, outer:D,t,
    size:(group===5?'ST':'М')+decimal(d)+(!D&&l?'×'+l:''),
    pitch:group<5&&group!==2?({4:0.7,5:0.8,6:1,8:1.25,10:1.5})[d]:null,
-   mass:i===0&&d===8&&l===30?15.5:null, key:id+':'+v, v
+   key:id+':'+v, v
  }))
  return {id,i,standard,name,feature,use,material,finish,variants,cat,group,category:categories[group],image:'products/'+i+'.jpg',source:sources[i]}
 })

@@ -9,9 +9,12 @@
   <link rel="icon" href="assets/logo.png" type="image/png">
   <link rel="stylesheet" href="assets/fonts.css">
   <link rel="stylesheet" href="styles.css">
-  <script src="drawing.js" defer></script>
+  <link rel="stylesheet" href="catalog.css">
+  <script defer src="catalog-data.js"></script>
+  <script defer src="drawing.js"></script>
+  <script defer src="app.js"></script>
 </head>
-<body id="top">
+<body id="top" data-page="index">
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <symbol id="phone" viewBox="0 0 24 24"><path d="M7.5 3.5h2l1.2 4.1-2 1.8a13 13 0 0 0 5.9 5.9l1.8-2 4.1 1.2v2a3 3 0 0 1-3.3 3 16 16 0 0 1-12.7-12.7 3 3 0 0 1 3-3.3Z"/></symbol>
     <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="1.5"/><path d="m3 6 9 7 9-7"/></symbol>
@@ -23,7 +26,7 @@
   </svg>
   <a class="skip" href="#main">К содержанию</a>
   <header class="wrap masthead">
-    <a class="brand" href="#top">
+    <a class="brand" href="index.html#top">
       <img src="assets/logo.png" width="48" height="48" alt="">
       ДАНТА-Трейд
     </a>
@@ -31,25 +34,20 @@
       Меню <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20"/><path d="M2 16h20"/></svg>
     </button>
     <nav id="navigation" aria-label="Основная навигация">
-      <a href="#about">О компании</a>
-      <a href="#contacts">Контакты</a>
+      <a aria-current="page" href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="about.html">О компании</a><a href="contacts.html">Контакты</a>
       <a class="menu-contact" href="tel:+375293623770"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>+375 29 362-37-70</a>
       <a class="menu-contact" href="mailto:dantatreid.by@gmail.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>dantatreid.by@gmail.com</a>
     </nav>
     <a class="header-phone" href="tel:+375293623770"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>+375 29 362-37-70</a>
   </header>
 
-  <main id="main" tabindex="-1">
+<main id="main" tabindex="-1">
     <section class="intro wrap" aria-labelledby="main-title">
       <div class="intro-copy">
         <h1 id="main-title">Строительный<br> крепёж оптом<br> в Гродно</h1>
-        <p>Болты, гайки и&nbsp;крепёж для&nbsp;монтажа.<br>Узнайте цену и&nbsp;наличие по&nbsp;телефону или&nbsp;по&nbsp;почте.</p>
-        <div class="actions">
-          <a class="call" href="tel:+375293623770"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>Позвонить</a>
-          <a class="write" href="mailto:dantatreid.by@gmail.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Написать на почту</a>
-        </div>
-      </div>
-      <figure class="drawing">
+        <p>Болты, гайки и&nbsp;крепёж для&nbsp;монтажа.<br>Выберите размеры и&nbsp;запросите цену у&nbsp;поставщика.</p>
+        <div class="actions"><a class="call" href="catalog.html">Открыть каталог</a><a class="write" href="tel:+375293623770"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>Позвонить</a></div>
+</div><div class="assembly-wrap"><figure class="drawing">
         <svg id="assembly" viewBox="0 0 760 540" role="img" aria-labelledby="drawing-title" xmlns="http://www.w3.org/2000/svg">
           <title id="drawing-title">Болтовое соединение в разборе. Болт, шайба и гайка</title>
           <defs>
@@ -175,24 +173,25 @@
           </svg>
           <span>Собрать узел</span>
         </button>
-      </figure>
+      </figure><div class="part-links"><a href="catalog.html?cat=bolt">Болты</a><a href="catalog.html?cat=washer">Шайбы</a><a href="catalog.html?cat=nut">Гайки</a></div></div>
     </section>
 
-    <section class="about" id="about" aria-labelledby="about-title">
-      <div class="wrap about-layout">
-        <div class="about-copy">
-          <h2 id="about-title">О компании</h2>
-          <p>ООО «ДАНТА-Трейд» поставляет строительный крепёж оптом организациям и&nbsp;частным покупателям.</p>
-          <p>Компания зарегистрирована в&nbsp;Гродно в&nbsp;2014&nbsp;году.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+    <section class="range wrap"><h2>Крепёж по видам</h2><div id="groups"></div></section>
+<section class="about" id="about"><div class="wrap about-layout"><div class="about-copy"><h2>О компании</h2><p>ООО «ДАНТА-Трейд» поставляет строительный крепёж оптом организациям и частным покупателям. Компания зарегистрирована в Гродно в 2014 году.</p><p><a class="link" href="about.html">Подробнее о компании</a></p></div></div></section>
+<section class="wrap split band"><h2>Почему выбирают ДАНТА‑Трейд</h2>
+  <div class="prose">
+    <h3>Болты, гайки и шайбы в одной поставке</h3>
+    <p>Пришлите спецификацию целиком. Так вы сможете уточнить стоимость всего комплекта и наличие каждого типоразмера.</p>
+    <h3>Оптовые заказы для частных покупателей</h3>
+    <p>Если строите дом или мастерскую, вы можете купить крепёж оптом как частное лицо.</p>
+    <h3>Прямая связь с поставщиком в Гродно</h3>
+    <p>По телефону можно сразу обсудить размеры, объём партии и условия получения. Если маркировка неизвестна, отправьте на почту фотографию детали с размерами.</p>
+  </div>
+</section><section class="contacts" id="contacts" aria-labelledby="contacts-title">
       <div class="wrap contact-layout">
         <div class="request">
           <h2 id="contacts-title">Контакты</h2>
-          <p>Чтобы узнать цену и&nbsp;наличие, сообщите, какой крепёж нужен и&nbsp;в&nbsp;каком количестве.</p>
+          <p>Чтобы узнать цену и&nbsp;наличие, сообщите, какой крепёж нужен и&nbsp;в&nbsp;каком количестве.</p><a class="more" href="contacts.html">Все контакты и карта</a>
         </div>
         <address>
           <div class="channel main-phone">
@@ -208,19 +207,18 @@
             <button type="button" class="copy" aria-label="Скопировать городской номер" data-copy="+375152680032" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><svg class="icon" aria-hidden="true"><use href="#done"/></svg></button>
           </div>
           <div class="channel location">
-            <a href="https://yandex.by/maps/?text=%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C%2C%20%D0%93%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A1%D1%83%D0%B2%D0%BE%D1%80%D0%BE%D0%B2%D0%B0%2C%20166"><span>На карте</span><strong>г. Гродно, ул. Суворова, 166</strong><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="https://yandex.by/maps/?ll=23.80676%2C53.65772&amp;z=17&amp;pt=23.80676%2C53.65772%2Cpm2rdm"><span>На карте</span><strong>г. Гродно, ул. Суворова, 166</strong><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
           </div>
         </address>
         <span class="feedback" role="status"></span>
       </div>
     </section>
-  </main>
-
-  <footer>
+  </main><footer>
     <div class="wrap footer-inner">
       <span>ООО «ДАНТА-Трейд»</span><span>УНП 591017826</span>
       <a href="#top">Наверх <svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
     </div>
   </footer>
+
 </body>
 </html>

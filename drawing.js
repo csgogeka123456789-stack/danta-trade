@@ -1,3 +1,4 @@
+if(document.querySelector(".drawing")){
 const drawing = document.querySelector(".drawing");
 const toggle = drawing.querySelector(".toggle");
 const label = toggle.querySelector("span");
@@ -75,6 +76,7 @@ reducedMotion.addEventListener("change", () => {
   if (reducedMotion.matches) moveTo(target);
 });
 
+}
 const feedback = document.querySelector(".feedback");
 let feedbackTimeout;
 for (const button of document.querySelectorAll("[data-copy]")) {

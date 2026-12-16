@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="625" viewBox="0 0 1040 625" role="img"><title>Диаграмма деятельности при поиске крепежа</title>
+<rect x="0" y="0" width="1040" height="625" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<ellipse cx="520" cy="26" rx="10" ry="10" fill="#20272C" stroke="#20272C" stroke-width="1.5"/>
+<polyline points="520.00,36.00 520.00,56.00" fill="none" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="515.00,46.00 520.00,56.00 525.00,46.00" fill="#20272C" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="371" y="56" width="298" height="48" rx="10" fill="#EEF2F3" stroke="#20272C" stroke-width="1.5"/>
+<text x="520.0" y="86.3" fill="#20272C" text-anchor="middle" font-family="Arial" font-weight="400" font-size="18">Открыть каталог</text>
+<polyline points="520.00,104.00 520.00,124.00" fill="none" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="515.00,114.00 520.00,124.00 525.00,114.00" fill="#20272C" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="371" y="124" width="298" height="50" rx="10" fill="#FFFFFF" stroke="#20272C" stroke-width="1.5"/>
+<text x="520.0" y="144.3" fill="#20272C" text-anchor="middle" font-family="Arial" font-weight="400" font-size="18">Выбрать категорию</text>
+<text x="520.0" y="166.3" fill="#20272C" text-anchor="middle" font-family="Arial" font-weight="400" font-size="18">крепежа</text>
+<polyline points="520.00,174.00 520.00,196.00" fill="none" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="515.00,186.00 520.00,196.00 525.00,186.00" fill="#20272C" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="371" y="196" width="298" height="52" rx="10" fill="#FFFFFF" stroke="#20272C" stroke-width="1.5"/>
+<text x="520.0" y="228.3" fill="#20272C" text-anchor="middle" font-family="Arial" font-weight="400" font-size="18">Задать условия поиска</text>
+<polyline points="520.00,248.00 520.00,272.00" fill="none" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="515.00,262.00 520.00,272.00 525.00,262.00" fill="#20272C" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="371" y="272" width="298" height="54" rx="10" fill="#FFFFFF" stroke="#20272C" stroke-width="1.5"/>
+<text x="520.0" y="294.3" fill="#20272C" text-anchor="middle" font-family="Arial" font-weight="400" font-size="18">Проверить найденные</text>
+<text x="520.0" y="316.3" fill="#20272C" text-anchor="middle" font-family="Arial" font-weight="400" font-size="18">изделия и размеры</text>
+<polyline points="520.00,326.00 520.00,347.00" fill="none" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="515.00,337.00 520.00,347.00 525.00,337.00" fill="#20272C" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="520.00,347.00 591.00,378.00 520.00,409.00 449.00,378.00" fill="#FFFFFF" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="520" y="384" fill="#20272C" text-anchor="middle" font-family="Arial" font-weight="400" font-size="16">Есть нужное?</text>
+<polyline points="449.00,378.00 272.00,378.00 272.00,222.00 371.00,222.00" fill="none" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="361.00,227.00 371.00,222.00 361.00,217.00" fill="#20272C" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="338" y="369" fill="#20272C" text-anchor="middle" font-family="Arial" font-weight="400" font-size="16">[нет]</text>
+<polyline points="520.00,409.00 520.00,455.00" fill="none" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="515.00,445.00 520.00,455.00 525.00,445.00" fill="#20272C" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="538" y="440" fill="#20272C" text-anchor="start" font-family="Arial" font-weight="400" font-size="16">[да]</text>
+<rect x="371" y="455" width="298" height="47" rx="10" fill="#EEF2F3" stroke="#20272C" stroke-width="1.5"/>
+<text x="520.0" y="484.8" fill="#20272C" text-anchor="middle" font-family="Arial" font-weight="400" font-size="18">Выбрать размер</text>
+<polyline points="520.00,502.00 520.00,524.00" fill="none" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="515.00,514.00 520.00,524.00 525.00,514.00" fill="#20272C" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="371" y="524" width="298" height="48" rx="10" fill="#FFFFFF" stroke="#20272C" stroke-width="1.5"/>
+<text x="520.0" y="543.3" fill="#20272C" text-anchor="middle" font-family="Arial" font-weight="400" font-size="18">Открыть карточку</text>
+<text x="520.0" y="565.3" fill="#20272C" text-anchor="middle" font-family="Arial" font-weight="400" font-size="18">и сверить характеристики</text>
+<polyline points="520.00,572.00 520.00,592.00" fill="none" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="515.00,582.00 520.00,592.00 525.00,582.00" fill="#20272C" stroke="#20272C" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="520" cy="604" rx="12" ry="12" fill="#FFFFFF" stroke="#20272C" stroke-width="1.5"/>
+<ellipse cx="520" cy="604" rx="7" ry="7" fill="#20272C" stroke="#20272C" stroke-width="1.5"/>
+</svg>
